@@ -10,7 +10,7 @@ I care a lot about performance and don't tolerate bloatware. These days I also l
 
 | Project | What it is |
 | :--- | :--- |
-| **[poshify-utilities](https://github.com/husseyexplores/poshify-utilities)** | Chrome extension for editing Shopify metafields ([Chrome Web Store](https://chromewebstore.google.com/detail/albldpmnhhhcjiladaacehfabibgbllk), ★36, 5/5). Launched in 2019 and never marketed once, just shared a couple times on Shopify forums. Peaked around 1.2k users before Shopify added native editing, and still has ~600 today. |
+| **[poshify-utilities](https://github.com/husseyexplores/poshify-utilities)** | Chrome extension for editing Shopify metafields ([Chrome Web Store](https://chromewebstore.google.com/detail/albldpmnhhhcjiladaacehfabibgbllk), ★36, 5/5). Launched in 2019 and still used by ~600 real people. (Why only ~600? Hey, I never marketed it once. Free-range organic users.) |
 | **[linux-tools](https://github.com/husseyexplores/linux-tools)** | Instant, local-first Linux desktop and terminal tools. Built because a calculator or scratchpad shouldn't need Electron, a login, and 400 MB of RAM. |
 | **[fun-projects](https://github.com/husseyexplores/fun-projects)** | Offline-first vanilla JS toys and simulations ([live](https://projects.husseyexplores.com)): boids, falling sand, night sky, knots, music theory, a 3D Rubik's cube, and more. |
 
