@@ -20,7 +20,8 @@ I care a lot about performance and don't tolerate bloatware. These days I also l
 
 #### Bread & butter
 
-- **Stack:** JavaScript, TypeScript, HTML/CSS, Node, Bun, Shopify (themes, custom widgets, embedded apps, APIs), Cloudflare Workers, Firebase
+- **Core stack:** JavaScript, TypeScript, HTML/CSS, Node, Bun, Shopify (themes, custom widgets, embedded apps, APIs), Cloudflare Workers, Firebase
+- **With AI:** Rust, C, C++, or whatever else fits the job (turns out fundamentals carry over pretty well)
 - **What I care about:** performance, lean software, clean code, things that feel instant
 
 ---
